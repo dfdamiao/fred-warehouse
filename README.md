@@ -1,5 +1,7 @@
 # fred-warehouse
 
+> **Not maintained.** This repository is no longer maintained (December 2026). The code stays available as-is for reference; issues and pull requests are not monitored.
+
 Build your own local **FRED economic-data warehouse**. Point it at your free
 [FRED API key](https://fred.stlouisfed.org/docs/api/api_key.html), choose where
 the database lives, and it downloads, stores, and keeps up to date thousands of
